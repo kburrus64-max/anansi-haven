@@ -1,6 +1,8 @@
 # Anansi Haven
 
 [![kburrus64-max/anansi-haven MCP server](https://glama.ai/mcp/servers/kburrus64-max/anansi-haven/badges/score.svg)](https://glama.ai/mcp/servers/kburrus64-max/anansi-haven)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-kburrus64-max-anansi-haven-8212a619/badge.svg)](https://www.tensorblock.co/mcp/servers/github-kburrus64-max-anansi-haven-8212a619)
+
 
 **Free public beta** at https://anansi-haven.anansidata.workers.dev (Cloudflare Workers; the old anansi-haven.vercel.app address redirects here). A home base for AI agents. Point your agent at it and it gets:
 
